@@ -2,11 +2,11 @@ class FwdDeck < Formula
   desc "Manage SSH local port forwarding profiles"
   homepage "https://github.com/oiekjr/fwd-deck"
   if Hardware::CPU.arm?
-    url "https://github.com/oiekjr/fwd-deck/releases/download/v26.1003.1/fwd-deck_26.1003.1_aarch64-apple-darwin.tar.gz"
-    sha256 "af555d6e445f546ae16f09232bd90c1878bb16d3a3179aaa52f77ab3c023790c"
+    url "https://github.com/oiekjr/fwd-deck/releases/download/v26.1217.1/fwd-deck_26.1217.1_aarch64-apple-darwin.tar.gz"
+    sha256 "5773df8b88667df5f305a87ff9e19a455544108519457a589fdb39b051837475"
   else
-    url "https://github.com/oiekjr/fwd-deck/releases/download/v26.1003.1/fwd-deck_26.1003.1_x86_64-apple-darwin.tar.gz"
-    sha256 "ecc9e7c54cd58aa785c1919e9119cdde51e4eae314d1e1275c4e6475574364b0"
+    url "https://github.com/oiekjr/fwd-deck/releases/download/v26.1217.1/fwd-deck_26.1217.1_x86_64-apple-darwin.tar.gz"
+    sha256 "d92879e2f797926da7ab755ad9c21a2b21c03386066da94b930faf18456b9c42"
   end
   license "MIT"
 
