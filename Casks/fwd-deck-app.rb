@@ -1,6 +1,6 @@
 cask "fwd-deck-app" do
-  version "26.1217.1"
-  sha256 "e50b38ab0df31301226228f4e519838d00caa972a893ffd5f9a2395eecd4c920"
+  version "26.1223.1"
+  sha256 "01b0f1167ef4aedcbc103c7bd1e2b4b16f15cdc61b01e4060154e817a2ac2c31"
 
   url "https://github.com/oiekjr/fwd-deck/releases/download/v#{version}/fwd-deck-app_#{version}_universal.dmg"
   name "Fwd Deck"
